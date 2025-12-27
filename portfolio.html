@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muthu Bhavani J | Portfolio</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Inter","Segoe UI",sans-serif;
+  -webkit-tap-highlight-color:transparent;
+}
+
+html{ scroll-behavior:smooth; }
+
+body{
+  background:#020617;
+  color:#e5e7eb;
+  line-height:1.6;
+}
+
+/* NAVBAR */
+nav{
+  position:fixed;
+  top:18px;
+  left:50%;
+  transform:translateX(-50%);
+  background:rgba(15,23,42,0.9);
+  padding:10px 26px;
+  border-radius:999px;
+  z-index:100;
+  backdrop-filter:blur(10px);
+  box-shadow:0 8px 30px rgba(0,0,0,0.5);
+}
+
+nav a{
+  color:#cbd5f5;
+  text-decoration:none;
+  margin:0 12px;
+  font-size:0.95rem;
+  padding:6px 12px;
+  border-radius:20px;
+  transition:0.3s;
+}
+
+nav a:hover{
+  background:#1e293b;
+  color:#fff;
+}
+
+/* HERO */
+#hero{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:80px 10%;
+  background:
+    radial-gradient(circle at top left,#1e1b4b,transparent 40%),
+    radial-gradient(circle at bottom right,#020617,transparent 50%);
+}
+
+.hero-text{
+  max-width:640px;
+}
+
+.hero-text h1{
+  font-size:3.8rem;
+  font-weight:800;
+  background:linear-gradient(90deg,#a5b4fc,#818cf8);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.hero-text p{
+  margin-top:14px;
+  font-size:1.3rem;
+  color:#c7d2fe;
+}
+
+.hero-text button{
+  margin-top:34px;
+  padding:14px 42px;
+  font-size:1rem;
+  color:#fff;
+  background:linear-gradient(90deg,#6366f1,#4f46e5);
+  border:none;
+  border-radius:999px;
+  cursor:pointer;
+  box-shadow:0 10px 40px rgba(99,102,241,0.45);
+  transition:0.3s;
+}
+
+.hero-text button:hover{
+  transform:translateY(-2px);
+}
+
+/* SECTIONS */
+section{ padding:70px 10%; }
+
+.container{
+  max-width:1100px;
+  margin:auto;
+}
+
+h2{
+  font-size:2.1rem;
+  margin-bottom:28px;
+}
+
+/* CARDS */
+.card{
+  background:linear-gradient(180deg,#0b1220,#0f172a);
+  padding:26px;
+  border-radius:18px;
+  border:1px solid #1e293b;
+  margin-bottom:22px;
+  box-shadow:0 15px 40px rgba(0,0,0,0.45);
+  transition:0.3s;
+  pointer-events:none;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 30px 70px rgba(99,102,241,0.25);
+}
+
+.card h3,.card h4{
+  margin-bottom:8px;
+  color:#f8fafc;
+}
+
+.card p{ color:#cbd5f5; }
+
+.card a{ pointer-events:auto; }
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:24px;
+}
+
+/* LINKS */
+a.link{
+  color:#a5b4fc;
+  text-decoration:none;
+}
+
+a.link:hover{ text-decoration:underline; }
+
+/* FOOTER */
+footer{
+  margin-top:40px;
+  padding:24px;
+  text-align:center;
+  color:#94a3b8;
+  border-top:1px solid #1e293b;
+}
+
+@media(max-width:900px){
+  .hero-text h1{ font-size:2.6rem; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="#about">About</a>
+  <a href="#education">Education</a>
+  <a href="#skills">Skills</a>
+  <a href="#certifications">Certifications</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- HERO -->
+<header id="hero">
+  <div class="hero-text">
+    <h1>Muthu Bhavani J</h1>
+    <p>Aspiring Software Engineer & UI/UX Enthusiast</p>
+    <button onclick="location.href='#about'">Explore</button>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <h2>About Me</h2>
+    <div class="card">
+      Aspiring Computer Science Engineering student with strong interest in
+      software development, problem solving, and UI/UX design.
+      Passionate about building clean, user-friendly applications.
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="container">
+    <h2>Education</h2>
+
+    <div class="card">
+      <h3>B.E – Computer Science and Engineering</h3>
+      Bannari Amman Institute of Technology
+      <p>Expected Graduation: 2028 | SGPA: 7.71</p>
+    </div>
+
+    <div class="card">
+      <h3>Higher Secondary (12th)</h3>
+      Akshaya Academy
+      <p>2024 | 86%</p>
+    </div>
+
+    <div class="card">
+      <h3>Secondary (10th)</h3>
+      Kalvi Matric School
+      <p>2022 | 85%</p>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="container">
+    <h2>Skills</h2>
+    <div class="grid">
+      <div class="card"><h4>Languages</h4>C (Intermediate), Python (Basics)</div>
+      <div class="card"><h4>Web</h4>HTML, CSS, React (Beginner)</div>
+      <div class="card"><h4>Concepts</h4>DSA (Basics), Networking (Basics)</div>
+      <div class="card"><h4>Tools</h4>VS Code, Figma, Canva</div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <div class="container">
+    <h2>Certifications & Achievements</h2>
+
+    <div class="grid">
+      <div class="card"><h4>Oracle Certification</h4>Successfully completed Oracle certification.</div>
+      <div class="card"><h4>Infosys Springboard</h4>Completed Basics of Python.</div>
+      <div class="card"><h4>NPTEL</h4>Currently preparing and enrolled.</div>
+      <div class="card"><h4>IPR Utsav Certification</h4>Certified participant.</div>
+      <div class="card"><h4>TCS CodeVita Hackathon</h4>Passed Round 1.</div>
+      <div class="card"><h4>NSS Unit–2</h4>Active member of National Service Scheme Unit–2.</div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <h2>Projects</h2>
+    <div class="card"><h3>Todo App with Login</h3>Task management with authentication</div>
+    <div class="card"><h3>React Navigation Bar</h3>Responsive component-based UI</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <h2>Contact</h2>
+    <div class="card">
+      Email: muthubhavanijd@gmail.com<br>
+      Phone: 7200350715<br>
+      <a class="link" href="https://github.com/Bhavani0907" target="_blank">GitHub</a> |
+      <a class="link" href="https://www.linkedin.com/in/muthu-bhavani-jd-165916355/" target="_blank">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2025 Muthu Bhavani J
+</footer>
+
+</body>
+</html>
